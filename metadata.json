@@ -1,0 +1,5 @@
+{
+  "name": "SelicCalc Pro",
+  "description": "Calculadora de investimentos completa com integração Selic, Juros Simples/Compostos e gráficos avançados.",
+  "requestFramePermissions": []
+}
